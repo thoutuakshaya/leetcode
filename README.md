@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/thoutuakshaya/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/thoutuakshaya/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/thoutuakshaya/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/thoutuakshaya/leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/thoutuakshaya/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/thoutuakshaya/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thoutuakshaya/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/thoutuakshaya/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/thoutuakshaya/leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/thoutuakshaya/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/thoutuakshaya/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/thoutuakshaya/leetcode/tree/master/0115-distinct-subsequences) |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/thoutuakshaya/leetcode/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/thoutuakshaya/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/thoutuakshaya/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Merge Sort

@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thoutuakshaya/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/thoutuakshaya/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/thoutuakshaya/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/thoutuakshaya/leetcode/tree/master/0042-trapping-rain-water) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thoutuakshaya/leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/thoutuakshaya/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/thoutuakshaya/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0208-implement-trie-prefix-tree](https://github.com/thoutuakshaya/leetcode/tree/master/0208-implement-trie-prefix-tree) |
